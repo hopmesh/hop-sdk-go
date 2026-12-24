@@ -1,6 +1,6 @@
 // Package hop is the Go server-side endpoint SDK: receive Hop messages with an net/http-shaped
 // surface, over the libhop C ABI via cgo. This file is the thin cgo layer; endpoint.go has the
-// ergonomics. libhop is found via -L below; build it with `cargo build -p hop`.
+// ergonomics. libhop is found via -L below; build it with `cargo build -p hop --release --locked`.
 package hop
 
 /*
